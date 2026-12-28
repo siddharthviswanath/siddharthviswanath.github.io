@@ -6,13 +6,14 @@ subtitle: <a href='https://engineering.yale.edu/academic-study/departments/compu
 
 profile:
   align: right
-  image: prof_pic.jpg
+  # To add your photo: save it as assets/img/profile.jpg and uncomment the next line
+  # image: profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>100 College St</p>
     <p>New Haven, Connecticut 06510</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
@@ -26,9 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hey! I'm Siddharth, a third year Computer Science PhD student advised by Dr. Smita Krishnaswamy at Yale University. My research interests are geometric deep learning, graph signal processing, and computational biology and neuroscience.
-<!-- Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder. -->
+Hey! I'm Siddharth, a fourth-year Computer Science PhD student at Yale University, advised by [Dr. Smita Krishnaswamy](https://krishnaswamylab.org/). I develop geometric and graph deep learning methods for graphs, manifolds, and point clouds, with applications to single-cell biology, proteins, and neuroscience.
 
-<!-- Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically. -->
+My research interests include geometric deep learning, representation learning, graph signal processing, foundation models, and AI scientists for biomedical applications.
 
-<!-- Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them. -->
+In summer 2026, I was a research intern in the Quantitative Medicine and Genomics Group at AbbVie, where I built graph neural networks over biomedical knowledge graphs to predict clinical trial success. Before Yale, I received my B.S. in Computer Science from the University of California, Irvine.

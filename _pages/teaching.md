@@ -2,11 +2,34 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+description: Courses I have taught and students I have mentored.
 nav: true
-nav_order: 6
+nav_order: 3
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+## Yale University
 
-Organize your courses by years, topics, or universities, however you like!
+**Teaching Assistant, Deep Learning Theory and Applications** (2025, 2026)
+
+- Led biweekly recitations for this cross-listed undergraduate/graduate course, covering optimization, backpropagation, CNNs, transformers, and generative models.
+- Held weekly office hours on theory and on debugging deep learning models in PyTorch.
+
+**Teaching Assistant, Geometric and Topological Machine Learning** (2025)
+
+- Led biweekly recitations for this cross-listed undergraduate/graduate course.
+- Held weekly office hours on theory and on debugging topological models in PyTorch.
+
+**Research Mentor, Summer Undergraduate Math Research at Yale (SUMRY) REU** (2025)
+
+- Mentored six undergraduates from multiple universities in the Graph Machine Learning research group, and lectured on graph signal processing.
+- Supervised a research paper on learning Laplacian eigenvectors for graph neural networks, published at TAG-DS 2026 ([arXiv](https://arxiv.org/abs/2509.02803)).
+
+## University of California, Irvine
+
+**Teaching Assistant, University Studies 1** (2021)
+
+- Taught a weekly class of 15 first-year students, introducing them to the resources of a research university.
+
+**Learning Assistant, ICS 31: Intro to Programming in Python** (2020 – 2021)
+
+- Supported first-year CS majors in lecture and held weekly office hours for projects and labs.
