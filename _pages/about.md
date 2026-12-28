@@ -12,4 +12,4 @@ I am a fourth-year PhD student at Yale University, advised by [Smita Krishnaswam
 
 My interests include representation learning, graph signal processing, foundation models, and AI scientists for biomedical applications.
 
-In summer 2026, I was a research intern at AbbVie, where I built graph neural networks over biomedical knowledge graphs to predict clinical trial success. I received my B.S. in Computer Science from the University of California, Irvine.
+I received my B.S. in Computer Science from the University of California, Irvine.
