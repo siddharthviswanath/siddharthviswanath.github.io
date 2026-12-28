@@ -1,134 +1,42 @@
-- title: Education
-  type: time_table
-  contents:
-    - title: Ph.D. in Computer Science
-      institution: Yale University
-      year: 2023 - Present
-      description:
-        - "Advisor: Dr. Smita Krishnaswamy"
-    - title: B.S. in Computer Science
-      institution: University of California, Irvine
-      year: 2019 - 2023
-      description:
-        - "GPA: 3.72/4.0"
+education:
+  - year: 2023 – Present
+    title: Ph.D. in Computer Science
+    place: Yale University
+    points:
+      - "Advisor: Dr. Smita Krishnaswamy"
+  - year: 2019 – 2023
+    title: B.S. in Computer Science
+    place: University of California, Irvine
+    points:
+      - "GPA: 3.72/4.0"
 
-- title: Research Interests
-  type: list
-  contents:
-    - Geometric Deep Learning, Representation Learning, and Graph Signal Processing
-    - Foundation Models and AI Scientists for Biomedical Applications
-    - Computational Biology and Neuroscience
-    - Protein Folding and Molecular Dynamics
+experience:
+  - year: Summer 2026
+    title: Research Intern, Quantitative Medicine and Genomics Group
+    place: AbbVie
+    points:
+      - Developed GNN models over a biomedical knowledge graph to predict clinical trial success from disease mechanisms.
+      - Validated across multiple clinical development stages, including a case study in a novel disease area (obesity).
+      - Built a software tool that lets researchers generate clinical trial success predictions for genes of interest.
+  - year: 2023 – Present
+    title: Ph.D. Researcher, Krishnaswamy Lab
+    place: Yale University
+    points:
+      - Develop geometric and graph deep learning methods for graphs, manifolds, and point clouds, applied to single-cell biology, proteins, and neuroscience.
+      - Lead projects end to end, from design and PyTorch implementation to publication, including GEFMAP, HiPoNet, ProtScape, BrainDyn, and RhinoNet.
+  - year: Spring 2023
+    title: Research Intern, Genomics Research Center
+    place: AbbVie
+    points:
+      - Applied spatial transcriptomics cell-type deconvolution methods (Seurat and RCTD in R; cell2location in Python) to 10x Visium ophthalmology datasets, recovering the correct tissue cell types with high accuracy.
+  - year: 2021 – 2023
+    title: Undergraduate Researcher
+    place: University of California, Irvine
+    points:
+      - Built a fractal dimension calculator for audio recordings and used it to study structural patterns in Africanist music. Published in MAA Focus.
 
-- title: Experience
-  type: time_table
-  contents:
-    - title: Research Intern, Quantitative Medicine and Genomics Group
-      institution: AbbVie
-      year: Summer 2026
-      description:
-        - Developed GNN models over a biomedical knowledge graph to predict clinical trial success from disease mechanisms.
-        - Validated across multiple clinical development stages, including a case study in a novel disease area (obesity).
-        - Built a software tool that lets researchers generate clinical trial success predictions for genes of interest.
-    - title: Ph.D. Researcher, Krishnaswamy Lab
-      institution: Yale University
-      year: 2023 - Present
-      description:
-        - Develop geometric and graph deep learning methods for graphs, manifolds, and point clouds, applied to single-cell biology, proteins, and neuroscience; lead projects end to end from design and PyTorch implementation to publication.
-        - Built models including GEFMAP (RECOMB 2024), HiPoNet (NeurIPS 2025), ProtScape (LoG 2026), BrainDyn (ICLR 2027), and RhinoNet.
-        - Mentored six undergraduates in the SUMRY REU program, leading to a TAG-DS 2026 paper on pre-training GNNs.
-    - title: Research Intern, Genomics Research Center
-      institution: AbbVie
-      year: Spring 2023
-      description:
-        - Applied spatial transcriptomics cell-type deconvolution methods (Seurat and RCTD in R; cell2location in Python) to 10x Visium ophthalmology datasets, recovering the correct tissue cell types with high accuracy.
-    - title: Undergraduate Researcher
-      institution: University of California, Irvine
-      year: 2021 - 2023
-      description:
-        - Studied structural patterns in Africanist music at the intersection of signal processing, fractal geometry, and computational music analysis.
-        - Built a fractal dimension calculator for audio recordings and found consistent fractal dimensions among recordings from similar geographic regions. Published in MAA Focus.
-
-- title: Invited Talks
-  type: time_table
-  contents:
-    - title: Garvan Institute of Medical Research, Sydney, Australia
-      year: 2026
-      description:
-        - HiPoNet
-    - title: Towards an AI Neuroscientist, Wu Tsai Institute, Yale University
-      year: 2026
-      description:
-        - BrainDyn
-    - title: Computational Genomics Summer Institute (CGSI), UCLA
-      year: 2025
-      description:
-        - HiPoNet
-    - title: Research in Computational Molecular Biology (RECOMB)
-      year: 2024
-      description:
-        - Inferring Metabolic States from scRNA-seq Data via Geometric Deep Learning
-
-- title: Posters
-  type: time_table
-  contents:
-    - title: New England Computational Biology Conference (NECB)
-      year: 2026
-      description:
-        - ProtScape
-    - title: Symposium on Machine Learning across Modalities, Yale University
-      year: 2026
-      description:
-        - HiPoNet
-    - title: NeurIPS, San Diego
-      year: 2025
-      description:
-        - HiPoNet
-    - title: Boehringer Ingelheim AI Summit, Ridgefield, Connecticut
-      year: 2024
-      description:
-        - ProtSCAPE
-    - title: Molecular Machine Learning Conference (MoML), MIT
-      year: 2024
-      description:
-        - ProtSCAPE
-
-- title: Service
-  type: time_table
-  contents:
-    - title: Conference Reviewer
-      year: 2025 - Present
-      description:
-        - ICLR 2027; NeurIPS 2026; ICML 2026; LoG 2025, 2026; MLCB 2026; NECB 2026; TAG-DS 2026
-    - title: Journal Reviewer
-      year: 2025
-      description:
-        - Frontiers in Molecular Biosciences
-    - title: Organizer, Math CEO Outreach Workshop
-      year: 2023
-      description:
-        - Helped organize "Fractals and Dance," engaging middle and high school students in exploring mathematical concepts through creative expression.
-
-- title: Fellowships and Awards
-  type: time_table
-  contents:
-    - year: 2024
-      items:
-        - RECOMB Travel Fellowship
-    - year: 2022
-      items:
-        - Summer Undergraduate Research Fellowship
-    - year: 2021 - 2022
-      items:
-        - Undergraduate Research Fellowship
-    - year: 2021
-      items:
-        - Summer Undergraduate Research Fellowship
-
-- title: Skills
-  type: map
-  contents:
-    - name: Languages
-      value: Python, R, C++, C, MATLAB
-    - name: Tools
-      value: PyTorch, PyTorch Geometric, NumPy, SciPy, HPC
+skills:
+  - year: Languages
+    title: Python, R, C++, C, MATLAB
+  - year: Tools
+    title: PyTorch, PyTorch Geometric, NumPy, SciPy, HPC

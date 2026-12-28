@@ -1,0 +1,38 @@
+reviewing:
+  - year: 2027
+    title: ICLR
+  - year: 2026
+    title: NeurIPS, ICML, Learning on Graphs (LoG), MLCB, NECB, TAG-DS
+  - year: 2025
+    title: Learning on Graphs (LoG), Frontiers in Molecular Biosciences
+
+teaching:
+  - year: 2025, 2026
+    title: Teaching Assistant, Deep Learning Theory and Applications
+    place: Yale University
+    points:
+      - Led biweekly recitations on optimization, backpropagation, CNNs, transformers, and generative models.
+      - Held weekly office hours on theory and on debugging models in PyTorch.
+  - year: 2025
+    title: Teaching Assistant, Geometric and Topological Machine Learning
+    place: Yale University
+    points:
+      - Led biweekly recitations and held weekly office hours on theory and on debugging topological models in PyTorch.
+  - year: 2021
+    title: Teaching Assistant, University Studies 1
+    place: University of California, Irvine
+  - year: 2020 – 2021
+    title: "Learning Assistant, ICS 31: Intro to Programming in Python"
+    place: University of California, Irvine
+
+mentorship:
+  - year: 2025
+    title: Research Mentor, Summer Undergraduate Math Research at Yale (SUMRY) REU
+    place: Yale University
+    points:
+      - Mentored six undergraduates in the Graph Machine Learning group and lectured on graph signal processing.
+      - Supervised their paper on learning Laplacian eigenvectors for graph neural networks, published at TAG-DS 2026.
+  - year: 2023
+    title: Organizer, Math CEO Outreach Workshop
+    points:
+      - Helped organize "Fractals and Dance," where middle and high school students explored mathematical ideas through creative expression.

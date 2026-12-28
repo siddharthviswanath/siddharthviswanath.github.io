@@ -1,0 +1,465 @@
+/*******************************************************************************
+ * Site design. Loaded last, so it overrides the al-folio theme styles.
+ ******************************************************************************/
+
+:root {
+  --global-bg-color: #fcfdfc;
+  --global-text-color: #18211e;
+  --global-text-color-light: #5b6863;
+  --global-theme-color: #17694c;
+  --global-hover-color: #0e4a35;
+  --global-divider-color: #dde4e0;
+  --global-card-bg-color: #ffffff;
+  --global-code-bg-color: #f1f5f3;
+  --site-tint: #e6f1ec;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #131917;
+  --global-text-color: #e6ece9;
+  --global-text-color-light: #9daba5;
+  --global-theme-color: #83d0ab;
+  --global-hover-color: #b0e6cb;
+  --global-divider-color: #2b3531;
+  --global-card-bg-color: #1a2220;
+  --global-code-bg-color: #1c2522;
+  --site-tint: #1d3029;
+}
+
+body {
+  font-family: "Hanken Grotesk", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.6;
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+// Navigation
+
+.navbar {
+  opacity: 1;
+  padding: 0.6rem 0;
+
+  .container {
+    padding-inline: 15px;
+  }
+}
+
+.navbar.navbar-light {
+  .navbar-brand {
+    font-size: 1.0625rem;
+    font-weight: 600;
+  }
+
+  .navbar-nav {
+    align-items: center;
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+    padding: 0.35rem 0.8rem;
+  }
+
+  .navbar-nav .nav-item .nav-link:hover {
+    color: var(--global-text-color);
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: var(--global-theme-color);
+    font-weight: 600;
+  }
+}
+
+#light-toggle {
+  display: flex;
+  align-items: center;
+  margin-left: 0.8rem;
+
+  // The theme script sets which of the three icons is displayed
+  #light-toggle-system,
+  #light-toggle-dark,
+  #light-toggle-light {
+    line-height: 1;
+    padding: 0;
+  }
+}
+
+// Landing page
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 290px;
+  gap: 3.5rem;
+  align-items: center;
+  padding-block: 1.5rem 3.5rem;
+
+  h1 {
+    font-size: clamp(2.1rem, 5vw, 2.9rem);
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin: 0;
+  }
+}
+
+.hero-role {
+  color: var(--global-text-color-light);
+  margin: 0.5rem 0 1.5rem;
+}
+
+.hero-bio p {
+  margin-bottom: 0.9rem;
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+
+  a {
+    font-weight: 500;
+  }
+
+  i {
+    margin-right: 0.45rem;
+  }
+}
+
+.hero-figure {
+  margin: 0;
+
+  canvas {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    color: var(--global-text-color-light);
+    font-size: 0.8125rem;
+    text-align: center;
+  }
+}
+
+// Section headings
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--global-divider-color);
+
+  h1 {
+    font-size: 2.1rem;
+    letter-spacing: -0.025em;
+    margin: 0;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+    margin: 0;
+  }
+}
+
+.section-action {
+  font-weight: 500;
+}
+
+.section-page {
+  padding-top: 0.5rem;
+
+  > h2 {
+    font-size: 1.3rem;
+    margin: 2.5rem 0 0.25rem;
+  }
+}
+
+// Dated entries (talks, awards, service, CV)
+
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.entry,
+.pub {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0 1.5rem;
+}
+
+.entry {
+  padding-block: 0.9rem;
+
+  p {
+    margin: 0;
+  }
+
+  & + .entry {
+    border-top: 1px solid var(--global-divider-color);
+  }
+}
+
+.entry-year {
+  color: var(--global-text-color-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.entry-title {
+  font-weight: 500;
+}
+
+.entry-place {
+  color: var(--global-text-color-light);
+}
+
+.entry-points {
+  margin: 0.4rem 0 0;
+  padding-left: 1.1rem;
+
+  li {
+    max-width: 65ch;
+    margin-bottom: 0.2rem;
+  }
+}
+
+// Publications
+
+.pub-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.25rem;
+
+  p {
+    color: var(--global-text-color-light);
+    font-size: 0.9375rem;
+    margin: 0;
+  }
+
+  input.bibsearch-form-input {
+    width: min(100%, 20rem);
+    margin: 0;
+    padding: 0.45rem 0.8rem;
+    color: var(--global-text-color);
+    background: var(--global-card-bg-color);
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    font: inherit;
+
+    &::placeholder {
+      color: var(--global-text-color-light);
+    }
+  }
+}
+
+.publications {
+  margin-top: 0;
+
+  h2.bibliography {
+    color: var(--global-text-color);
+    border: 0;
+    font-size: 1.3rem;
+    text-align: left;
+    margin: 2.25rem 0 0;
+    padding: 0;
+  }
+
+  ol.bibliography > li {
+    margin: 0;
+    padding-block: 1.35rem;
+  }
+
+  ol.bibliography > li + li {
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  // The year is already the group heading here
+  &.by-year .pub-year {
+    display: none;
+  }
+}
+
+.pub-venue {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.pub-abbr {
+  color: var(--global-theme-color);
+  background: var(--site-tint);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  padding: 0.15rem 0.55rem;
+}
+
+.is-preprint .pub-abbr {
+  color: var(--global-text-color-light);
+  background: var(--global-code-bg-color);
+}
+
+.pub-year {
+  color: var(--global-text-color-light);
+  font-size: 0.9375rem;
+  padding-left: 0.55rem;
+}
+
+.pub-title {
+  font-size: 1.125rem;
+  line-height: 1.35;
+  margin: 0 0 0.35rem;
+
+  a {
+    color: var(--global-text-color);
+  }
+
+  a:hover {
+    color: var(--global-theme-color);
+    text-decoration: none;
+  }
+}
+
+.pub-authors {
+  color: var(--global-text-color-light);
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+
+  strong {
+    color: var(--global-text-color);
+    font-weight: 600;
+  }
+}
+
+.pub-where {
+  font-size: 1rem;
+  margin: 0.2rem 0 0;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: 0.5rem;
+
+  a,
+  button {
+    color: var(--global-theme-color);
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+  }
+
+  a:hover,
+  button:hover {
+    color: var(--global-hover-color);
+    text-decoration: underline;
+  }
+}
+
+.pub-bibtex {
+  margin-top: 0.75rem;
+
+  figure,
+  pre {
+    margin: 0;
+  }
+
+  pre {
+    font-size: 0.8125rem;
+    line-height: 1.55;
+    padding: 0.75rem 1rem;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+// Footer
+
+footer.sticky-bottom {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+  padding-block: 1.75rem;
+
+  .container {
+    text-align: left;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding-block: 0.5rem 2.5rem;
+  }
+
+  .hero-figure {
+    max-width: 260px;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .entry,
+  .pub {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+  }
+
+  .entry {
+    gap: 0;
+  }
+
+  .pub-venue {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .navbar.navbar-light .navbar-nav {
+    align-items: flex-end;
+    padding-top: 0.5rem;
+  }
+
+  #light-toggle {
+    margin: 0.5rem 0.8rem 0.25rem;
+  }
+}

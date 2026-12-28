@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<div class="section-page">
+  <header class="section-head">
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {% if page.action %}
+      <a class="section-action" href="{% if page.action.url contains '://' %}{{ page.action.url }}{% else %}{{ page.action.url | relative_url }}{% endif %}">{{ page.action.label }}</a>
+    {% endif %}
+  </header>
+  {{ content }}
+</div>

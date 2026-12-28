@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>{{ page.title }}</title>
+    <meta http-equiv="refresh" content="0; url={{ page.to | relative_url }}">
+    <link rel="canonical" href="{{ page.to | absolute_url }}">
+  </head>
+  <body>
+    <p>This page has moved to <a href="{{ page.to | relative_url }}">{{ page.to | absolute_url }}</a>.</p>
+  </body>
+</html>

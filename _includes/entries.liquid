@@ -1,0 +1,16 @@
+<ul class="entries">
+  {% for item in include.items %}
+    <li class="entry">
+      <span class="entry-year">{{ item.year }}</span>
+      <div class="entry-body">
+        <p class="entry-title">{{ item.title }}</p>
+        {% if item.place %}<p class="entry-place">{{ item.place }}</p>{% endif %}
+        {% if item.points %}
+          <ul class="entry-points">
+            {% for point in item.points %}<li>{{ point }}</li>{% endfor %}
+          </ul>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,30 @@
+talks:
+  - year: 2026
+    title: "HiPoNet: A Topology-Preserving Multi-View Neural Network for High Dimensional Point Cloud and Single-Cell Data"
+    place: Garvan Institute of Medical Research, Sydney, Australia
+  - year: 2026
+    title: "BrainDyn: A Sheaf Neural ODE for Generative Brain Dynamics"
+    place: Towards an AI Neuroscientist, Wu Tsai Institute, Yale University
+  - year: 2025
+    title: "HiPoNet: A Topology-Preserving Multi-View Neural Network for High Dimensional Point Cloud and Single-Cell Data"
+    place: Computational Genomics Summer Institute (CGSI), UCLA
+  - year: 2024
+    title: Inferring Metabolic States from scRNA-seq Data via Geometric Deep Learning
+    place: Research in Computational Molecular Biology (RECOMB)
+
+posters:
+  - year: 2026
+    title: "ProtScape: A Molecular Structure and Energy-Aware Representation for Protein Conformation Generation"
+    place: New England Computational Biology Conference (NECB)
+  - year: 2026
+    title: "HiPoNet: A Topology-Preserving Multi-View Neural Network for High Dimensional Point Cloud and Single-Cell Data"
+    place: Symposium on Machine Learning across Modalities, Yale University
+  - year: 2025
+    title: "HiPoNet: A Topology-Preserving Multi-View Neural Network for High Dimensional Point Cloud and Single-Cell Data"
+    place: NeurIPS, San Diego, California
+  - year: 2024
+    title: "ProtSCAPE: Mapping the Landscape of Protein Conformation in Molecular Dynamics"
+    place: Boehringer Ingelheim AI Summit, Ridgefield, Connecticut
+  - year: 2024
+    title: "ProtSCAPE: Mapping the Landscape of Protein Conformation in Molecular Dynamics"
+    place: Molecular Machine Learning Conference (MoML), MIT
