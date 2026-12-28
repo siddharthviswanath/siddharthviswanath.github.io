@@ -4,28 +4,42 @@ const ninja = document.querySelector('ninja-keys');
 // add the home and posts menu items
 ninja.data = [{
     id: "nav-about",
-    title: "about",
+    title: "About",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-publications",
-          title: "publications",
-          description: "Publications and preprints in reverse chronological order. * denotes equal contribution; † denotes alphabetical author order.",
+  },{id: "nav-research",
+          title: "Research",
+          description: "Publications and preprints by Siddharth Viswanath.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/publications/";
+            window.location.href = "/research/";
           },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Courses I have taught and students I have mentored.",
+        },{id: "nav-talks",
+          title: "Talks",
+          description: "Talks and poster presentations by Siddharth Viswanath.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/teaching/";
+            window.location.href = "/talks/";
+          },
+        },{id: "nav-awards",
+          title: "Awards",
+          description: "Fellowships and awards received by Siddharth Viswanath.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/awards/";
+          },
+        },{id: "nav-service",
+          title: "Service",
+          description: "Reviewing, teaching, mentorship, and outreach by Siddharth Viswanath.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/service/";
           },
         },{id: "nav-cv",
-          title: "cv",
-          description: "Click the PDF icon for my resume.",
+          title: "CV",
+          description: "Education, experience, and skills of Siddharth Viswanath.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
